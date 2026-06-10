@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Всё о играх - Главная</title>
+    <link rel="stylesheet" href="memchiki.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="header-content">
+                <h1 class="site-title">Игровой уголок вместе с CHebupel</h1>
+                <nav class="navbar">
+                    <ul class="nav-list">
+                        <li class="nav-item"><a href="index.html" class="nav-link active">Главная</a></li>
+                        <li class="nav-item"><a href="#" class="nav-link" onclick="openModal()">Галерея мемчиков</a></li>
+                        <li class="nav-item"><a href="#" class="nav-link" onclick="openFactsModal()">Факты</a></li>
+                        <li class="nav-item"><a href="#" class="nav-link" onclick="openTopGamesModal()">Топы игр</a></li>
+                         <li class="nav-item"><a href="#" class="nav-link" onclick="openNewsModal()">Новости</a></li>
+                        <li class="nav-item"><a href="#" class="nav-link" onclick="openAboutModal()">О нас</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+        
+        <main class="main-content">
+            <section class="intro-section">
+                <h2 class="section-title">О чём этот сайт?</h2>
+                <div class="content-block">
+                    <p>Этот сайт посвящён удивительному миру видеоигр. Здесь я делюсь своими впечатлениями, обзорами и интересными фактами о компьютерных и консольных играх. (на счёт консольных я ещё подумаю)</p>
+                    <p>Видеоигры давно перестали быть просто развлечением — это целое искусство, способ рассказать истории и создать уникальные миры, в которые хочется возвращаться снова и снова.</p>
+                </div>
+                
+                <h2 class="section-title">Почему игры — это круто!?!?!?!?!?</h2>
+                <div class="content-block">
+                    <ul class="features-list">
+                        <li class="feature-item">Игры позволяют погрузиться в уникальные миры и истории</li>
+                        <li class="feature-item">Современные игры — это синтез искусства, музыки и технологий</li>
+                        <li class="feature-item">Гейминг развивает логическое мышление и реакцию</li>
+                        <li class="feature-item">Многопользовательские игры объединяют людей со всего мира</li>
+                        <li class="feature-item">Индустрия игр постоянно развивается и удивляет новыми технологиями</li>
+                    </ul>
+                </div>
+            </section>
+        </main>
+        
+        <footer class="footer">
+            <div class="footer-content">
+                <p> 👤 Автор: КМС ПО ПИВУ в War Thunder, Крутой Фнафер, Профессиональный Маенкрапфтер, Чоткий роблоксер,  Профессионал Undertale и Deltarune, Знаток Baldi Basics, Диджей в Soundpad, Знаток Hotline Miami 1\2, Суетолог в Need For Speed: Most Wanted 2012, Игрок Escape From Tarkov, Опытный в Geoguessr, Опытный в BeatBlock, Механик в MSC, Водитель в ETS 2, Охрана лоутаба в CS2, Подпивас в CSS, студент высшего разряда (он же CHebupel)</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Модальное окно с мемчиками -->
+    <div id="galleryModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 class="modal-title"><i class="fas fa-image"></i> Галерея мемчиков</h2>
+                <span class="close-modal" onclick="closeModal()">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div class="gallery-grid">
+                    <div class="meme-card"><img src="file:///C:/Users/gusej/OneDrive/Desktop/praktichki/memi/oboiminecraft.jpg" class="meme-img" onclick="window.open(this.src, '_blank')"><div class="meme-description">
+                        <h3>Обои Minecraft</h3><p>Крутые_майнкрапфт_обои_качать.png</p></div></div>
+
+                    <div class="meme-card"><img src="file:///C:/Users/gusej/OneDrive/Desktop/praktichki/memi/popadanie.jpg" class="meme-img" onclick="window.open(this.src, '_blank')"><div class="meme-description">
+                        <h3>ПОПАДАНИЕ В ПУЛЕМЕТ!</h3><p>Когда выстрелил в Tiger на КВ-2, но весь урон сьел пулемет</p></div></div>
+
+                    <div class="meme-card"><img src="file:///C:/Users/gusej/OneDrive/Desktop/praktichki/memi/vveditetekst.webp" class="meme-img" onclick="window.open(this.src, '_blank')"><div class="meme-description">
+                        <h3>...</h3><p>Введите текст</p></div></div>
+
+                    <div class="meme-card"><img src="file:///C:/Users/gusej/OneDrive/Desktop/praktichki/memi/blyatya2.jpg" class="meme-img" onclick="window.open(this.src, '_blank')"><div class="meme-description">
+                        <h3>БЛ@Т" Я ВТОРОЙ</h3><p>Не, ну быть вторым не очень...</p></div></div>
+
+                    <div class="meme-card"><img src="file:///C:/Users/gusej/OneDrive/Desktop/praktichki/memi/cs2gomoseki.jpg" class="meme-img" onclick="window.open(this.src, '_blank')"><div class="meme-description">
+                        <h3>В КС ДОБАВЯТ ГОМСЕКОВ?</h3><p>я в шоке......</p></div></div>
+
+                    <div class="meme-card"><img src="file:///C:/Users/gusej/OneDrive/Desktop/praktichki/memi/luftwafflen.jpg" class="meme-img" onclick="window.open(this.src, '_blank')"><div class="meme-description">
+                        <h3>Luftwafflen</h3><p>Разработчики Warthunder планировали добавить...</p></div></div>
+
+                    <div class="meme-card"><img src="file:///C:/Users/gusej/OneDrive/Desktop/praktichki/memi/blyat.jpg" class="meme-img" onclick="window.open(this.src, '_blank')"><div class="meme-description">
+                        <h3>Кто то забыл скачать мод</h3><p>Что видит друг когда я сказал "Зацени прикол"</p></div></div>
+
+                    <div class="meme-card"><img src="file:///C:/Users/gusej/OneDrive/Desktop/praktichki/memi/dohodyaga.jpg" class="meme-img" onclick="window.open(this.src, '_blank')"><div class="meme-description">
+                        <h3>Гастрит (ой, то есть Гастер)</h3><p>Доходяга зелёный</p></div></div>
+
+                    <div class="meme-card"><img src="file:///C:/Users/gusej/OneDrive/Desktop/praktichki/memi/snowrunner.jpg" class="meme-img" onclick="window.open(this.src, '_blank')"><div class="meme-description">
+                        <h3>Опять новичок застрял в болоте</h3><p>Кто нибудь притащите камаз</p></div></div>
+
+                    <div class="meme-card"><img src="file:///C:/Users/gusej/OneDrive/Desktop/praktichki/memi/plan.jpg" class="meme-img" onclick="window.open(this.src, '_blank')"><div class="meme-description">
+                        <h3>План</h3><p>Друзья говорили:"Погнали ещё ласт вин катку"</p></div></div>
+
+                    <div class="meme-card"><img src="file:///C:/Users/gusej/OneDrive/Desktop/praktichki/memi/stendofchik.jpg" class="meme-img" onclick="window.open(this.src, '_blank')"><div class="meme-description">
+                        <h3>Братва из Стендофчика</h3><p>Не, ну с такими братками и элиту можно за день набить</p></div></div>
+
+                    <div class="meme-card"><img src="file:///C:/Users/gusej/OneDrive/Desktop/praktichki/memi/lelele.jpg" class="meme-img" onclick="window.open(this.src, '_blank')"><div class="meme-description">
+                        <h3>Знакомое лицо</h3><p>Даже не знаю кто это</p></div></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Модальное окно О нас-->
+<div id="aboutModal" class="modal">
+    <div class="modal-content">
+        <div class="modal-header">
+            <h2 class="modal-title"><i class="fas fa-address-card"></i> О нас</h2>
+            <span class="close-modal" onclick="closeAboutModal()">&times;</span>
+        </div>
+        <div class="modal-body">
+            <!--Блок с информацией о пользователе-->
+            <section class="contact-info">
+                <h2 class="section-title">Кто я такой?</h2>
+                <div class="profile-card">
+                    <div class="profile-avatar">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                    <div class="profile-details">
+                        <h3 class="profile-name">_CHebupel_</h3>
+                        <p class="profile-specialization"><i class="fas fa-tag"></i> Главный по играм, мемам и вартандеру</p>
+                        <p class="profile-email">
+                            <i class="fas fa-envelope"></i> Email: <a href="mailto:chebupel@games.ru">chebupel@games.ru</a>
+                        </p>
+                        <p class="profile-location">
+                            <i class="fas fa-map-marker-alt"></i> Я нахожусь в: Мальта, Валлетта.
+                        </p>
+                        <div class="profile-social">
+                            <a href="#" target="_blank" rel="noopener noreferrer" class="social-link"><i class="fab fa-discord"></i> Discord</a>
+                            <a href="#" target="_blank" rel="noopener noreferrer" class="social-link"><i class="fab fa-telegram"></i> TGK</a>
+                            <a href="#" target="_blank" rel="noopener noreferrer" class="social-link"><i class="fab fa-vk"></i> VK</a>
+                            <a href="#" target="_blank" rel="noopener noreferrer" class="social-link"><i class="fab fa-steam"></i> Steam</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!--Форма связи-->
+            <section class="contact-form-section">
+                <h2 class="section-title">Напиши мне</h2>
+                <p class="form-note">Поля, отмеченные <span class="required-star">*</span>, обязательны для заполнения.</p>
+                <form action="#" method="post" class="contact-form" id="aboutForm">
+                    <div class="form-group">
+                        <label for="modal-name">Имя <span class="required-star">*</span></label>
+                        <input type="text" id="modal-name" name="name" placeholder="Ваше имя" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="modal-email">Email <span class="required-star">*</span></label>
+                        <input type="email" id="modal-email" name="email" placeholder="your@email.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="modal-topic">Тема сообщения</label>
+                        <select id="modal-topic" name="topic">
+                            <option value="suggestion">Предложение</option>
+                            <option value="question">Вопрос по сайту</option>
+                            <option value="bug">Нашел баг</option>
+                            <option value="other">Другое</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="modal-message">Сообщение <span class="required-star">*</span></label>
+                        <textarea id="modal-message" name="message" rows="5" placeholder="Текст сообщения..." required></textarea>
+                    </div>
+                    <div class="form-group form-group-checkbox">
+                        <input type="checkbox" id="modal-consent" name="consent" required>
+                        <label for="modal-consent">Я согласен на обработку персональных данных</label>
+                    </div>
+                    <button type="submit" class="submit-btn">Отправить сообщение</button>
+                </form>
+            </section>
+
+            <section class="extra-info">
+                <h2 class="section-title">Какая-то инфа</h2>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h3><i class="fas fa-clock"></i> График ответов</h3>
+                        <p>Если хочешь что то черкануть мне, пиши в такое время, я отвечю тебе (но это не точно):</p>
+                        <ul class="info-list">
+                            <li>Пн-Пт: с 13:30 до 22:00</li>
+                            <li>Сб-Вс: с 12:00 до 00:00</li>
+                        </ul>
+                    </div>
+                    <div class="info-card">
+                        <h3><i class="fas fa-question-circle"></i> Часто спрашивают</h3>
+                        <ul class="faq-list">
+                            <li><strong>В: Куда идти?</strong> А: Играть, само собой!</li>
+                            <li><strong>В: Где мемы?</strong> А: На главной, жми "Галерея".</li>
+                            <li><strong>В: Как с тобой связаться?</strong> А: Через форму выше или в соцсетях.</li>
+                            <li><strong>В: Будут ли новые игры в топе?</strong> А: Да, топ будет обновляться!</li>
+                            <li><strong>В: А можно предложить свою игру?</strong> А: Конечно, пиши в форму!</li>
+                        </ul>
+                    </div>
+                    <div class="info-card">
+                        <h3><i class="fas fa-lightbulb"></i> Как связаться</h3>
+                        <p>1. Заполни форму сверху (или пиши в соцсетях).<br>2. Жди ответа, я обязательно отвечу! (наверное, я подумаю)</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+</div>
+
+    <!--Модальное окно Факты-->
+    <div id="factsModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 class="modal-title"><i class="fas fa-lightbulb"></i> Интересные факты об играх</h2>
+                <span class="close-modal" onclick="closeFactsModal()">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div class="facts-grid">
+                    <div class="fact-card"><div class="fact-icon"><i class="fas fa-gamepad"></i></div><h3>Симулятор Камня</h3><p>А вы знали, что в симуляторе камня, есть камни</p><div class="fact-source">Источник: Gaming Memes</div></div>
+
+                    <div class="fact-card"><div class="fact-icon"><i class="fas fa-dragon"></i></div><h3>Minecraft рекорды</h3><p>Рекорд по постройке ракеты из АГШ поставлен за 20 минут и 3 секунды</p><div class="fact-source">Источник: Mojang Stats</div></div>
+
+                    <div class="fact-card"><div class="fact-icon"><i class="fas fa-trophy"></i></div><h3>Самый дорогой турнир</h3><p>Турнир по Standoff 2 на карте Sandstone с призовым фондом 15₸</p><div class="fact-source">Источник: Esports Earnings</div></div>
+
+                    <div class="fact-card"><div class="fact-icon"><i class="fas fa-music"></i></div><h3>Музыка в Undertale</h3><p>Саундтрек к Undertale/Deltarune написан разработчиком с проблемами с запястьями</p><div class="fact-source">Источник: Toby Fox</div></div>
+                    <div class="fact-card"><div class="fact-icon"><i class="fas fa-robot"></i></div><h3>ИИ посоветовал Factorio</h3><p>В каком-то году ИИ посоветовал купить Factorio и все DLC к ней</p><div class="fact-source">Источник: OpenAI</div></div>
+
+                    <div class="fact-card"><div class="fact-icon"><i class="fas fa-skull"></i></div><h3>Tarkov и Тагилла</h3><p>Кукуха Тагиллы поехала настолько, что он видит в ЧВК гвозди, которые надо забить</p><div class="fact-source">Источник: Escape from Tarkov Wiki</div></div>
+                    <div class="fact-card"><div class="fact-icon"><i class="fas fa-globe"></i></div><h3>World of Warcraft</h3><p>В World of Warcraft было что-то настолько эпичное, что это вошло в историю</p><div class="fact-source">Источник: Blizzard</div></div>
+
+                    <div class="fact-card"><div class="fact-icon"><i class="fas fa-space-shuttle"></i></div><h3>Kerbal Space Program</h3><p>Мем с мелким пацаном, коверкающим рожу, пришёл к нам из этой игры</p><div class="fact-source">Источник: KSP Community</div></div>
+                    <div class="fact-card"><div class="fact-icon"><i class="fas fa-coffee"></i></div><h3>Разработка игр</h3><p>Первый компьютерный клон "Pong" был создан за одну ночь</p><div class="fact-source">Источник: Game History</div></div>
+                    <!-- 10-й факт с классом centered-fact -->
+                    <div class="fact-card centered-fact"><div class="fact-icon"><i class="fas fa-star"></i></div><h3>Самый большой мод</h3><p>Мод "The Forgotten City" для Skyrim превратился в отдельную полноценную игру</p><div class="fact-source">Источник: ModDB</div></div>
+                </div>
+                <div class="fun-fact-quote">
+                    <p>"Видеоигры — это искусство, которое объединяет миллионы людей по всему миру!"</p>
+                    <div class="quote-author">— _CHebupel_, главный по играм</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Модальное окно Топы игр с двумя вкладками -->
+    <div id="topGamesModal" class="modal">
+        <div class="modal-content top-games-modal-content">
+            <div class="modal-header">
+                <h2 class="modal-title"><i class="fas fa-trophy"></i> Топы игр</h2>
+                <span class="close-modal" onclick="closeTopGamesModal()">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div class="top-tabs">
+                    <button class="tab-btn active" id="tabPopularBtn" onclick="showTopPanel('popular')"><i class="fas fa-globe"></i> Популярные источники</button>
+                    <button class="tab-btn" id="tabChebupelBtn" onclick="showTopPanel('chebupel')"><i class="fas fa-user-astronaut"></i> От CHebupel'я</button>
+                </div>
+
+                <!--Топ из популярных источников-->
+                <div id="popularPanel" class="top-panel active-panel">
+                    <div class="top-games-intro"><p>🏆 Топ игр по версии IGN, Metacritic и GameSpot</p></div>
+                    <div class="top-games-list">
+                        <div class="top-game-item"><div class="game-rank rank-gold">1</div><div class="game-info"><h3 class="game-title title-gold"><i class="fab fa-steam"></i> The Legend of Zelda: Breath of the Wild</h3><p class="game-desc">Шедевр открытого мира, переопределивший жанр приключенческих игр.</p><div class="game-meta"><span><i class="fas fa-tag"></i> Приключения, Open World</span><span><i class="far fa-calendar-alt"></i> 2017</span><span><i class="fas fa-star"></i> 10/10</span></div></div></div>
+
+                        <div class="top-game-item"><div class="game-rank rank-silver">2</div><div class="game-info"><h3 class="game-title title-silver"><i class="fab fa-steam"></i> Red Dead Redemption 2</h3><p class="game-desc">Невероятно детализированный вестерн с глубоким сюжетом и живым миром.</p><div class="game-meta"><span><i class="fas fa-tag"></i> Экшен, Вестерн</span><span><i class="far fa-calendar-alt"></i> 2018</span><span><i class="fas fa-star"></i> 9.8/10</span></div></div></div>
+
+                        <div class="top-game-item"><div class="game-rank rank-bronze">3</div><div class="game-info"><h3 class="game-title title-bronze"><i class="fab fa-steam"></i> God of War (2018)</h3><p class="game-desc">Новое прочтение легендарной серии с камерой от третьего плеча и эмоциональным сюжетом.</p><div class="game-meta"><span><i class="fas fa-tag"></i> Экшен, Приключения</span><span><i class="far fa-calendar-alt"></i> 2018</span><span><i class="fas fa-star"></i> 9.5/10</span></div></div></div>
+
+                        <div class="top-game-item"><div class="game-rank rank-gray">4</div><div class="game-info"><h3 class="game-title title-gray"><i class="fab fa-steam"></i> Elden Ring</h3><p class="game-desc">Грандиозная RPG от FromSoftware с огромным открытым миром.</p><div class="game-meta"><span><i class="fas fa-tag"></i> RPG, Souls-like</span><span><i class="far fa-calendar-alt"></i> 2022</span><span><i class="fas fa-star"></i> 9.5/10</span></div></div></div>
+
+                        <div class="top-game-item"><div class="game-rank rank-gray">5</div><div class="game-info"><h3 class="game-title title-gray"><i class="fab fa-steam"></i> The Witcher 3: Wild Hunt</h3><p class="game-desc">Фэнтезийная RPG с потрясающими сюжетными квестами и атмосферой.</p><div class="game-meta"><span><i class="fas fa-tag"></i> RPG, Фэнтези</span><span><i class="far fa-calendar-alt"></i> 2015</span><span><i class="fas fa-star"></i> 9.3/10</span></div></div></div>
+
+                        <div class="top-game-item"><div class="game-rank rank-gray">6</div><div class="game-info"><h3 class="game-title title-gray"><i class="fab fa-steam"></i> Half-Life 2</h3><p class="game-desc">Классика FPS, повлиявшая на целое поколение шутеров.</p><div class="game-meta"><span><i class="fas fa-tag"></i> FPS, Шутер</span><span><i class="far fa-calendar-alt"></i> 2004</span><span><i class="fas fa-star"></i> 9.2/10</span></div></div></div>
+
+                        <div class="top-game-item"><div class="game-rank rank-gray">7</div><div class="game-info"><h3 class="game-title title-gray"><i class="fab fa-steam"></i> Portal 2</h3><p class="game-desc">Гениальный головоломка с великолепным юмором и кооперативом.</p><div class="game-meta"><span><i class="fas fa-tag"></i> Головоломка</span><span><i class="far fa-calendar-alt"></i> 2011</span><span><i class="fas fa-star"></i> 9.1/10</span></div></div></div>
+
+                        <div class="top-game-item"><div class="game-rank rank-gray">8</div><div class="game-info"><h3 class="game-title title-gray"><i class="fab fa-steam"></i> BioShock Infinite</h3><p class="game-desc">Захватывающий сюжет с неожиданными поворотами и прекрасный мир Колумбии.</p><div class="game-meta"><span><i class="fas fa-tag"></i> FPS, Экшен</span><span><i class="far fa-calendar-alt"></i> 2013</span><span><i class="fas fa-star"></i> 9.0/10</span></div></div></div>
+
+                        <div class="top-game-item"><div class="game-rank rank-gray">9</div><div class="game-info"><h3 class="game-title title-gray"><i class="fab fa-steam"></i> Mass Effect 2</h3><p class="game-desc">Космическая опера с глубокими персонажами и моральным выбором.</p><div class="game-meta"><span><i class="fas fa-tag"></i> RPG, Sci-Fi</span><span><i class="far fa-calendar-alt"></i> 2010</span><span><i class="fas fa-star"></i> 9.0/10</span></div></div></div>
+
+                        <div class="top-game-item"><div class="game-rank rank-gray">10</div><div class="game-info"><h3 class="game-title title-gray"><i class="fab fa-steam"></i> Disco Elysium</h3><p class="game-desc">Уникальная детективная RPG с невероятной глубиной диалогов.</p><div class="game-meta"><span><i class="fas fa-tag"></i> RPG, Детектив</span><span><i class="far fa-calendar-alt"></i> 2019</span><span><i class="fas fa-star"></i> 9.5/10</span></div></div></div>
+                    </div>
+                </div>
+
+                <!--Топ от CHebupel'я-->
+                <div id="chebupelPanel" class="top-panel">
+                    <div class="top-games-intro"><p>🎮 Топ игр по мнению великого CHebupel</p></div>
+                    <div class="top-games-list">
+                        <div class="top-game-item"><div class="game-rank rank-gold">1</div><div class="game-info"><h3 class="game-title title-gold"><i class="fab fa-steam"></i> Need For Speed: Most Wanted (2012)</h3><p class="game-desc">Когда ты играешь в игру с момента её релиза в детстве и играешь до сих пор, ты проникаешься игрой и начинаешь обожать её всем сердцем.</p><div class="game-meta"><span><i class="fas fa-tag"></i> Аркада, Гонки</span><span><i class="far fa-calendar-alt"></i> 2012</span><span><i class="fas fa-star"></i> 10/10</span></div></div></div>
+                        <div class="top-game-item"><div class="game-rank rank-gold">2</div><div class="game-info"><h3 class="game-title title-gold"><i class="fab fa-steam"></i> War Thunder</h3><p class="game-desc">Заходите люди поиграть в War Thunder, там, блин, очень красиво! Танки, Самолёты, Вертолёты, Корабли, тут всё есть чё тебе надо!</p><div class="game-meta"><span><i class="fas fa-tag"></i> MMO, Авиа-Танковый симулятор</span><span><i class="far fa-calendar-alt"></i> 2012</span><span><i class="fas fa-star"></i> 9.5/10</span></div></div></div>
+
+                        <div class="top-game-item"><div class="game-rank rank-gold">3</div><div class="game-info"><h3 class="game-title title-gold"><i class="fab fa-steam"></i> Undertale / Deltarune</h3><p class="game-desc">Я плакал в конце и это великолепно.</p><div class="game-meta"><span><i class="fas fa-tag"></i> RPG, Инди</span><span><i class="far fa-calendar-alt"></i> 2015 / 2018</span><span><i class="fas fa-star"></i> Бесценно/10</span></div></div></div>
+
+                        <div class="top-game-item"><div class="game-rank rank-silver">4</div><div class="game-info"><h3 class="game-title title-silver"><i class="fab fa-steam"></i> Escape from Tarkov</h3><p class="game-desc">АХАХАХАХА, НУ ВОТ ОН Я! ТАГИЛА-А! СМОТРИ НЕ ОБОСРИСЬ!</p><div class="game-meta"><span><i class="fas fa-tag"></i> FPS, Хардкор</span><span><i class="far fa-calendar-alt"></i> 2016</span><span><i class="fas fa-star"></i> 8/10</span></div></div></div>
+
+                        <div class="top-game-item"><div class="game-rank rank-silver">5</div><div class="game-info"><h3 class="game-title title-silver"><i class="fab fa-steam"></i> BeatBlock</h3><p class="game-desc">Ритм-игра, где нужно не просто выживать, а делать это под крутой бит.</p><div class="game-meta"><span><i class="fas fa-tag"></i> Ритм-игра, Инди</span><span><i class="far fa-calendar-alt"></i> 2020</span><span><i class="fas fa-star"></i> 8.5/10</span></div></div></div>
+
+                        <div class="top-game-item"><div class="game-rank rank-silver">6</div><div class="game-info"><h3 class="game-title title-silver"><i class="fab fa-steam"></i> Baldi's Basics</h3><p class="game-desc">Казалось бы, обычный лысий балбес, что с него можно взять?.... Можно.</p><div class="game-meta"><span><i class="fas fa-tag"></i> Хоррор, Инди</span><span><i class="far fa-calendar-alt"></i> 2018</span><span><i class="fas fa-star"></i> 8/10</span></div></div></div>
+
+                        <div class="top-game-item"><div class="game-rank rank-bronze">7</div><div class="game-info"><h3 class="game-title title-bronze"><i class="fab fa-steam"></i> The Stanley Parable: Ultra Deluxe</h3><p class="game-desc">Как то раз Диктор сказал:"На самом деле Стенли жирный наркоман и снимает распутных женщин"</p><div class="game-meta"><span><i class="fas fa-tag"></i> Симулятор ходьбы, Инди</span><span><i class="far fa-calendar-alt"></i> 2022</span><span><i class="fas fa-star"></i> 9/10</span></div></div></div>
+
+                        <div class="top-game-item"><div class="game-rank rank-bronze">8</div><div class="game-info"><h3 class="game-title title-bronze"><i class="fab fa-steam">
+                        </i> Ваша Мать</h3><p class="game-desc">Игра где над вами может доминировать женщина</p>
+                        <div class="game-meta"><span><i class="fas fa-tag">
+                        </i> Симулятор жизни, Мем</span><span><i class="fas fa-star">
+                        </i> Бесконечность/10</span></div></div></div>
+
+                        <div class="top-game-item"><div class="game-rank rank-bronze">9</div><div class="game-info"><h3 class="game-title title-bronze"><i class="fab fa-steam"></i> Geoguessr</h3><p class="game-desc">Я люблю Гану!</p><div class="game-meta"><span><i class="fas fa-tag"></i> Головоломка, География</span><span><i class="far fa-calendar-alt"></i> 2013</span><span><i class="fas fa-star"></i> 8/10</span></div></div></div>
+
+                        <div class="top-game-item"><div class="game-rank rank-bronze">10</div><div class="game-info"><h3 class="game-title title-bronze"><i class="fab fa-steam"></i> Hotline Miami 1/2</h3><p class="game-desc">Развели какой то курятник в Майами и всё. Мне нравится!</p><div class="game-meta"><span><i class="fas fa-tag"></i> Top-down shooter, Инди</span><span><i class="far fa-calendar-alt"></i> 2012 / 2015</span><span><i class="fas fa-star"></i> 9/10</span></div></div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--Модальное окно с новостями-->
+    <div id="newsModal" class="modal">
+        <div class="modal-content news-modal-content">
+            <div class="modal-header">
+                <h2 class="modal-title"><i class="fas fa-newspaper"></i> Игровые новости</h2>
+                <span class="close-modal" onclick="closeNewsModal()">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div class="news-intro">
+                    <p>📰 Свежие новости из мира видеоигр</p>
+                </div>
+                <div class="news-list">
+                    <!-- Новость 1 -->
+                    <div class="news-item">
+                        <div class="news-icon"><i class="fas fa-gamepad"></i></div>
+                        <div class="news-content">
+                            <div class="news-date"><i class="far fa-calendar-alt"></i> 15 мая 2026</div>
+                            <h3 class="news-title">GTA VI получила первый официальный трейлер</h3>
+                            <p class="news-desc">Rockstar Games наконец-то показала долгожданный трейлер GTA VI. Действие игры развернётся в Vice City и новых локациях. Релиз ожидается в 2026 году.</p>
+                            <div class="news-tags"><span><i class="fas fa-tag"></i> Rockstar</span><span><i class="fas fa-clock"></i> 2 часа назад</span></div>
+                        </div>
+                    </div>
+
+                    <!-- Новость 2 -->
+                    <div class="news-item">
+                        <div class="news-icon"><i class="fab fa-steam"></i></div>
+                        <div class="news-content">
+                            <div class="news-date"><i class="far fa-calendar-alt"></i> 14 мая 2026</div>
+                            <h3 class="news-title">Летняя распродажа в Steam стартует через неделю</h3>
+                            <p class="news-desc">Valve анонсировала даты начала летней распродажи. Скидки достигнут 90% на тысячи игр. Не пропустите!</p>
+                            <div class="news-tags"><span><i class="fas fa-tag"></i> Steam</span><span><i class="fas fa-clock"></i> 1 день назад</span></div>
+                        </div>
+                    </div>
+
+                    <!-- Новость 3 -->
+                    <div class="news-item">
+                        <div class="news-icon"><i class="fas fa-trophy"></i></div>
+                        <div class="news-content">
+                            <div class="news-date"><i class="far fa-calendar-alt"></i> 13 мая 2026</div>
+                            <h3 class="news-title">War Thunder получил новую нацию — Китай</h3>
+                            <p class="news-desc">Gaijin Entertainment добавила китайскую технику в игру. Игроков ждут новые танки, самолёты и вертолёты. Баланс обещают доделать в ближайшее время.</p>
+                            <div class="news-tags"><span><i class="fas fa-tag"></i> War Thunder</span><span><i class="fas fa-clock"></i> 2 дня назад</span></div>
+                        </div>
+                    </div>
+
+                    <!-- Новость 4 -->
+                    <div class="news-item">
+                        <div class="news-icon"><i class="fas fa-dragon"></i></div>
+                        <div class="news-content">
+                            <div class="news-date"><i class="far fa-calendar-alt"></i> 12 мая 2026</div>
+                            <h3 class="news-title">Minecraft 1.21 выйдет в следующем месяце</h3>
+                            <p class="news-desc">Mojang анонсировала обновление 1.21, которое добавит новые биомы, мобов и механику крафта. Ждите больше подробностей на Minecraft Live.</p>
+                            <div class="news-tags"><span><i class="fas fa-tag"></i> Minecraft</span><span><i class="fas fa-clock"></i> 3 дня назад</span></div>
+                        </div>
+                    </div>
+
+                    <!-- Новость 5 -->
+                    <div class="news-item">
+                        <div class="news-icon"><i class="fas fa-robot"></i></div>
+                        <div class="news-content">
+                            <div class="news-date"><i class="far fa-calendar-alt"></i> 11 мая 2026</div>
+                            <h3 class="news-title">Half-Life 3: тайна раскрыта?</h3>
+                            <p class="news-desc">В сети появились слухи о разработке Half-Life 3. Valve пока не комментирует, но инсайдеры утверждают, что игра находится в активной разработке.</p>
+                            <div class="news-tags"><span><i class="fas fa-tag"></i> Valve</span><span><i class="fas fa-clock"></i> 4 дня назад</span></div>
+                        </div>
+                    </div>
+
+                    <!-- Новость 6 -->
+                    <div class="news-item">
+                        <div class="news-icon"><i class="fas fa-space-shuttle"></i></div>
+                        <div class="news-content">
+                            <div class="news-date"><i class="far fa-calendar-alt"></i> 10 мая 2026</div>
+                            <h3 class="news-title">Kerbal Space Program 2 получила большое обновление</h3>
+                            <p class="news-desc">Разработчики добавили новые двигатели, детали и исправили множество багов. Теперь строить ракеты стало ещё интереснее!</p>
+                            <div class="news-tags"><span><i class="fas fa-tag"></i> KSP 2</span><span><i class="fas fa-clock"></i> 5 дней назад</span></div>
+                        </div>
+                    </div>
+
+                    <!-- Новость 7 -->
+                    <div class="news-item">
+                        <div class="news-icon"><i class="fas fa-skull"></i></div>
+                        <div class="news-content">
+                            <div class="news-date"><i class="far fa-calendar-alt"></i> 9 мая 2026</div>
+                            <h3 class="news-title">Escape from Tarkov: новый патч изменил механику лечения</h3>
+                            <p class="news-desc">Battlestate Games выпустили обновление, которое перерабатывает систему лечения. Игроки уже спорят о том, стало лучше или хуже.</p>
+                            <div class="news-tags"><span><i class="fas fa-tag"></i> EFT</span><span><i class="fas fa-clock"></i> 6 дней назад</span></div>
+                        </div>
+                    </div>
+
+                    <!-- Новость 8 -->
+                    <div class="news-item">
+                        <div class="news-icon"><i class="fas fa-music"></i></div>
+                        <div class="news-content">
+                            <div class="news-date"><i class="far fa-calendar-alt"></i> 8 мая 2026</div>
+                            <h3 class="news-title">Deltarune Глава 3 выйдет раньше ожидаемого</h3>
+                            <p class="news-desc">Тоби Фокс сообщил, что работа над третьей главой Deltarune идёт быстрее запланированного. Релиз ожидается уже в конце этого года.</p>
+                            <div class="news-tags"><span><i class="fas fa-tag"></i> Deltarune</span><span><i class="fas fa-clock"></i> 7 дней назад</span></div>
+                        </div>
+                    </div>
+
+                    <!-- Новость 9 -->
+                    <div class="news-item">
+                        <div class="news-icon"><i class="fas fa-car"></i></div>
+                        <div class="news-content">
+                            <div class="news-date"><i class="far fa-calendar-alt"></i> 7 мая 2026</div>
+                            <h3 class="news-title">Need For Speed возвращается к истокам</h3>
+                            <p class="news-desc">Electronic Arts анонсировала новую часть NFS, которая вернётся к корням серии — подпольные гонки и тюнинг будут в центре внимания.</p>
+                            <div class="news-tags"><span><i class="fas fa-tag"></i> Need For Speed</span><span><i class="fas fa-clock"></i> 8 дней назад</span></div>
+                        </div>
+                    </div>
+
+                    <!-- Новость 10 -->
+                    <div class="news-item">
+                        <div class="news-icon"><i class="fas fa-tv"></i></div>
+                        <div class="news-content">
+                            <div class="news-date"><i class="far fa-calendar-alt"></i> 6 мая 2026</div>
+                            <h3 class="news-title">The Witcher 4: первые концепт-арты появились в сети</h3>
+                            <p class="news-desc">CD Projekt RED показали концепт-арты новой части Ведьмака. Судя по изображениям, нас ждёт новая школа ведьмаков и неизведанные земли.</p>
+                            <div class="news-tags"><span><i class="fas fa-tag"></i> The Witcher</span><span><i class="fas fa-clock"></i> 9 дней назад</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Блок со свежей новостью внизу -->
+                <div class="breaking-news">
+                    <p><i class="fas fa-bell"></i> 🔥 ТОЛЬКО ЧТО: Завтра стартует бесплатный уикенд в Escape from Tarkov! Успейте попробовать!</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>
